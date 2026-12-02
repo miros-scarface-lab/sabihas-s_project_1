@@ -211,14 +211,14 @@ if ($lost_result && !empty($found_rows)) {
                Item Name = 40%
                Category  = 25%
                Location  = 25%
-               Date      = 25% (Capped at 100%)
+               Date      = 10%
                ===================================== */
 
             $match_percentage =
                 ($item_name_score * 0.40) +
                 ($category_score * 0.25) +
                 ($location_score * 0.25) +
-                ($date_score * 0.25);
+                ($date_score * 0.10);
 
             if ($match_percentage > 100) {
                 $match_percentage = 100;
